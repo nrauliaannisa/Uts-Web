@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <title>Data Siswa - SMKN 2 Takalar</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- Menggunakan CSS Manual -->
+    <link rel="stylesheet" href="css/tabel.css">
+</head>
+
+<body>
+    <header>
+        <div class="header-content">
+            <img src="images/logo-sekolah.jpg" alt="Logo" class="logo-header">
+            <span class="header-title">DATA SISWA SMKN 2 TAKALAR</span>
+        </div>
+    </header>
+
+    <div class="main-container">
+        <!-- Sidebar Navigasi -->
+        <aside class="sidebar-manual">
+            <ul class="menu-list">
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="tabel-siswa.html" class="aktif">Data Siswa</a></li>
+                <li><a href="form-siswa.html">Form Siswa</a></li>
+                <li><a href="landing-page.html">Beranda</a></li>
+                <li><a href="login.html" class="logout-link">Keluar</a></li>
+            </ul>
+        </aside>
+
+        <!-- Bagian Utama -->
+        <section class="main-content">
+            <div class="content-header">
+                <h2 class="judul-halaman">Data Siswa SMKN 2 Takalar</h2>
+                <a href="form.html" class="btn-tambah"> + Tambah Siswa</a>
+            </div>
+
+            <div class="table-container">
+                <table class="custom-table">
+                    <thead>
+                        <tr>
+                            <th>No</th>
+                            <th>Foto</th>
+                            <th>Nama Lengkap</th>
+                            <th>L/P</th>
+                            <th>NISN</th>
+                            <th>Jurusan</th>
+                            <th class="text-center">Aksi</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td><img src="images/foto.jpg" alt="Siswa" class="img-siswa"></td>
+                            <td>Ahmad Salim</td>
+                            <td>L</td>
+                            <td>0056789123</td>
+                            <td>Rekayasa Perangkat Lunak</td>
+                            <td class="text-center">
+                                <a href="form.html" class="btn-aksi edit">Edit</a>
+                                <a href="#" class="btn-aksi hapus">Hapus</a>
+                            </td>        
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td><img src="images/foto.jpg" alt="Siswa" class="img-siswa"></td>
+                            <td>Siti Maryam</td>
+                            <td>P</td>
+                            <td>0056789445</td>
+                            <td>Teknik Komputer & Jaringan</td>
+                            <td class="text-center">
+                                <a href="form.html" class="btn-aksi edit">Edit</a>
+                                <a href="#" class="btn-aksi hapus">Hapus</a>
+                            </td>    
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td><img src="images/foto.jpg" alt="Siswa" class="img-siswa"></td>
+                            <td>Aulia</td>
+                            <td>P</td>
+                            <td>60900124004</td>
+                            <td>Sistem Informasi</td>
+                            <td class="text-center">
+                                <a href="form.html" class="btn-aksi edit">Edit</a>
+                                <a href="#" class="btn-aksi hapus">Hapus</a>
+                            </td>   
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td><img src="images/foto.jpg" alt="Siswa" class="img-siswa"></td>
+                            <td>Kameria</td>
+                            <td>P</td>
+                            <td>60900125013</td>
+                            <td>SI</td>
+                            <td class="text-center">
+                                <a href="form.html" class="btn-aksi edit">Edit</a>
+                                <a href="#" class="btn-aksi hapus">Hapus</a>
+                            </td> 
+                        </tr> 
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 SMK Negeri 2 Takalar. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>

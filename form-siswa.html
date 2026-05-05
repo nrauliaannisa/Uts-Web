@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <title>Tambah Data - SMKN 2 Takalar</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- Menggunakan CSS Manual -->
+    <link rel="stylesheet" href="css/form.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <img src="images/logo-sekolah.jpg" alt="Logo SMKN 2 Takalar" class="logo-header">
+            <span class="header-title">FORM SMKN 2 Takalar</span>
+        </div>
+    </header>
+
+    <div class="main-container">
+        <!-- Sidebar Navigasi -->
+        <aside>
+            <ul class="menu-sidebar">
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="tabel-siswa.html" class="aktif">Data Siswa</a></li>
+                <li><a href="form-siswa.html">Form Siswa</a></li>
+                <li><a href="landing-page.html">Beranda</a></li>
+                <li><a href="login.html" class="menu-logout">Keluar</a></li>        
+            </ul>
+        </aside>
+
+        <!-- Area Form Utama -->
+        <section class="main-content">
+            <div class="container-form">
+                <h2 class="form-title">Tambah Data Siswa</h2>
+                <hr class="divider">
+                
+                <form action="tabel.html" method="post">
+
+                    <div class="field-group">
+                        <label for="foto">Foto Profil</label>
+                        <input type="file" id="foto" name="foto" class="input-custom">
+                    </div>
+
+                    <div class="field-group">
+                        <label for="nama">Nama Lengkap</label>
+                        <input type="text" id="nama" name="nama" class="input-custom" placeholder="Masukkan nama lengkap">
+                    </div>
+
+                    <div class="field-group">
+                        <label>Jenis Kelamin</label>
+                        <div class="radio-options">
+                            <label><input type="radio" name="jk" value="L"> Laki-laki</label>
+                            <label><input type="radio" name="jk" value="P"> Perempuan</label>
+                        </div>
+                    </div>
+
+                    <div class="field-group">
+                        <label for="tanggal">Tanggal Lahir</label>
+                        <input type="date" id="tanggal" name="tanggal" class="input-custom">
+                    </div>
+
+                    <div class="field-group">
+                        <label for="jurusan">Program Keahlian</label>
+                        <select id="jurusan" name="jurusan" class="input-custom">
+                            <option value="">-- Pilih Jurusan --</option>
+                            <option value="TKJ">Teknik Komputer & Jaringan</option>
+                            <option value="RPL">Rekayasa Perangkat Lunak</option>
+                            <option value="TSM">Teknik Sepeda Motor</option>
+                            <option value="TKR">Teknik Kendaraan Ringan</option>
+                            <option value="BR">Bisnis Retail</option>
+                        </select>
+                    </div>
+
+                    <div class="action-buttons">
+                        <button type="submit" class="btn-submit">Simpan Data</button>
+                        <button type="reset" class="btn-reset">Batal</button>
+                    </div>
+
+                </form>
+            </div>
+        </section>
+    </div>
+
+    <footer class="footer-bottom">
+        <p>&copy; 2026 SMK Negeri 2 Takalar. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>

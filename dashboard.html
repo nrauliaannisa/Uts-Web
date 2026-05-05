@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <title>Dashboard - SMKN 2 Takalar</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+
+<body>
+    <header>
+        <div class="header-content">
+            <img src="images/logo-sekolah.jpg" alt="Logo SMKN 2 Takalar" class="logo-header">
+            <span class="header-title">DASHBOARD SMKN 2 TAKALAR</span>
+        </div>
+    </header>
+
+    <div class="main-container">
+        <!-- Sidebar Navigasi -->
+        <aside class="sidebar-navy">
+            <ul class="menu-list">
+                <li><a href="dashboard.html" class="aktif">Dashboard</a></li>
+                <li><a href="form-siswa.html">Form Siswa</a></li>
+                <li><a href="tabel-siswa.html">Data Siswa</a></li>
+                <li><a href="landing-page.html">Beranda</a></li>
+                <li><a href="login.html" class="logout-link">Keluar</a></li>        
+            </ul>
+        </aside>
+
+        <!-- Bagian Utama -->
+        <section class="main-content">
+            <!-- Banner Selamat Datang -->
+            <div class="welcome-banner">
+                <div class="banner-info">
+                    <h2 class="banner-title">Selamat Datang di Panel Admin</h2>
+                    <p class="banner-subtitle">Status: Administrator Sekolah (SMKN 2 Takalar)</p>
+                </div>
+            </div>
+
+            <!-- Area Statistik -->
+            <div class="stats-container">
+                <!-- Card Siswa -->
+                <div class="stat-card">
+                    <div class="stat-icon icon-siswa">S</div>
+                    <div class="stat-data">
+                        <p class="stat-label">Total Siswa Aktif</p>
+                        <h3 class="stat-number">850</h3>
+                    </div>
+                </div>
+
+                <!-- Card Jurusan -->
+                <div class="stat-card">
+                    <div class="stat-icon icon-jurusan">J</div>
+                    <div class="stat-data">
+                        <p class="stat-label">Program Keahlian</p>
+                        <h3 class="stat-number">5 Jurusan</h3>
+                    </div>
+                </div>
+
+                <!-- Card Kalender -->
+                <div class="stat-card">
+                    <div class="stat-icon icon-kalender">K</div>
+                    <div class="stat-data">
+                        <p class="stat-label">Kalender Akademik</p>
+                        <h3 class="stat-number" id="tanggalHari"></h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer class="footer-bottom">
+        <p>&copy; 2026 SMK Negeri 2 Takalar. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        const today = new Date();
+        const options = { day: 'numeric', month: 'long', year: 'numeric' };
+        document.getElementById('tanggalHari').textContent = today.toLocaleDateString('id-ID', options);
+    </script>
+</body>
+</html>
